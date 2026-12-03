@@ -84,13 +84,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   document.querySelectorAll("[data-wp2-card-image]").forEach(function (image) {
     function replaceBrokenImage() {
-      var frame = image.parentElement;
       image.remove();
-      if (frame) {
-        // Let CSS render the shared no-cover placeholder (row number on a hairline grid).
-        // Setting text here would fight the ::after counter and print a stray "//".
-        frame.classList.add("is-empty");
-      }
     }
     if (image.complete && !image.naturalWidth) replaceBrokenImage();
     else image.addEventListener("error", replaceBrokenImage, { once: true });
@@ -105,9 +99,8 @@ document.addEventListener("DOMContentLoaded", function () {
     tocPanel.hidden = !open;
   }
   if (toc && tocButton && tocPanel) {
-    var desktopToc = window.matchMedia("(min-width: 1024px) and (pointer: fine)");
-    setToc(desktopToc.matches);
-    desktopToc.addEventListener("change", function (event) { setToc(event.matches); });
+    var desktopToc = window.matchMedia("(min-width: 1281px) and (pointer: fine)");
+    desktopToc.addEventListener("change", function () { setToc(false); });
     tocButton.addEventListener("click", function () { setToc(tocPanel.hidden); });
     tocPanel.querySelectorAll("a").forEach(function (link) {
       link.addEventListener("click", function () {
