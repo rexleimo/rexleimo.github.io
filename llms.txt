@@ -1,22 +1,60 @@
-# Rex AI — Rust & AI Engineering
-> A bilingual (zh-CN / English) engineering blog focused on Rust systems programming, AI agents, and developer tooling. Practical, runnable tutorials with real code and production caveats.
+# Rex AI Programming (梦兽编程) — AI Engineering, Rust Tutorials & AI Subscriptions
+> Bilingual (zh-CN / English) technical engineering site and AI developer services platform at https://rexai.top/. Publishes production Rust & AI Agent tutorials, open-source agent tooling, official ChatGPT/Gemini subscription top-ups, and multi-model AI Coding API plans.
 
-## Rust Tutorials (flagship)
-- [Ditch Arduino: Rust + Embassy on RP2040 (zh-CN)](https://rexai.top/tutorials/rust/rust-embassy-embedded-rp2040/): Bare-metal `no_std` async blink with the Embassy framework on a Raspberry Pi Pico — full project, Cargo.toml, memory.x, and 5 beginner pitfalls.
-- [Ditch Arduino: Rust + Embassy on RP2040 (English)](https://rexai.top/en/tutorials/rust/rust-embassy-embedded-rp2040/): Same guide in English.
-- [Stop Hand-Rolling JWT Validation: OIDC + Axum Auth (zh-CN)](https://rexai.top/tutorials/rust/rust-oidc-axum-auth/): Production-grade Bearer-token validation middleware in Axum — JWKS fetching, algorithm whitelist, iss/aud checks, clock-skew tolerance.
-- [Stop Hand-Rolling JWT Validation: OIDC + Axum Auth (English)](https://rexai.top/en/tutorials/rust/rust-oidc-axum-auth/): Same guide in English.
-- [A 1000x Gap: Rust Memory Safety vs C/C++ CVEs (zh-CN)](https://rexai.top/tutorials/rust/rust-memory-safety-cve/): Google's 2025 data showing Rust cuts memory-safety bugs ~1000x, with a C/Rust use-after-free comparison and an actionable checklist.
-- [A 1000x Gap: Rust Memory Safety vs C/C++ CVEs (English)](https://rexai.top/en/tutorials/rust/rust-memory-safety-cve/): Same analysis in English.
+## Core Commercial Services & Pricing (CNY)
 
-## Coverage
-- Rust: async/await, ownership & borrow checker, embedded (`no_std` / Embassy), web (Axum), security (OIDC / JWT), memory safety.
-- AI: agents, LLMs, coding agents, terminal UIs.
-- Engineering: systems programming, performance, best practices.
+- [Products Hub (zh-CN)](https://rexai.top/products/): Central directory of all Rex AI commercial services, open-source agent frameworks, and free online developer tools.
+- [Products Hub (English)](https://rexai.top/en/products/): English product directory covering paid services and open-source projects.
+- [ChatGPT & Gemini Official Recharge & GPT-100 (/gpt/)](https://rexai.top/gpt/): Official account top-up & carpool plans with WeChat Pay / Alipay (typically delivered in 5–30 minutes, 30-day warranty against non-violation drops).
+  - ChatGPT Plus (Philippines region official direct recharge): ¥130/month (same GPT-5/voice/search features as US region, personal account)
+  - ChatGPT Plus (US region official direct recharge): ¥145/month (native US billing, personal account, lowest risk)
+  - GPT-100 3-seat carpool (Pro 5x quota): ¥240/month
+  - GPT-100 2-seat time-shifted carpool (Pro 5x quota, recommended): ¥360/month
+  - ChatGPT Pro 100 (5x solo official recharge): ¥720/month
+  - ChatGPT Pro 200 (20x solo official recharge): ¥1190/month
+  - Google AI Pro / Gemini Pro (personal warranty activation / family): ¥89/month; solo pre-built account (warranted): ¥119
+  - Google AI Ultra 20x family seat (own Google account, includes Antigravity / Flow credits): ¥219/month
+  - Google AI Ultra 5x solo official recharge: ¥449/month
+- [REX AI Coding Multi-Model API Subscription (zh-CN)](https://tool.rexai.top/zh-cn/tools/cc-codex-portal): Single-series weekly-cycle multi-model API subscription for Claude Code, Codex CLI, Cursor, and AI agents.
+- [REX AI Coding Multi-Model API Subscription (English)](https://tool.rexai.top/tools/cc-codex-portal): English portal for REX AI Coding API plans.
+  - Billing rule: 1 RMB = 1 point = $1 official API quota; granted monthly points = payment + tiered bonus (up to +10%); weekly points = granted ÷ 4.3, replenished every 7 days anchored to activation time.
+  - Model multipliers (20+ models in one pool): GPT 0.15x, Grok 0.15x, Claude 0.25x, Gemini 0.30x, PoW-Pro 0.50x, Chinese models (DeepSeek/Kimi/GLM) 0.65x.
+  - Quick passes & add-ons: Daily pack ¥6/1d (6 pts), Weekly pass ¥35/7d (35 pts), Add-on packs ¥19 (50 pts) / ¥35 (100 pts).
+  - Monthly plans (30 days, 9 tiers): Starter ¥69 (69 pts) · Lite ¥99 (101 pts, +2%) · Standard ¥139 (145 pts, +4%) · Advanced ¥189 (198 pts, +5%) · Pro ¥369 (391 pts, +6%) · Heavy ¥529 (571 pts, +8%) · Flagship ¥689 (751 pts, +9%) · Ultimate ¥900 (990 pts, +10%) · Max ¥1299 (1429 pts, +10%).
+- [AI Tool Directory](https://rexai.top/tools/rexai-tool-directory/): Curated developer AI tool index.
 
-## Languages
-- 中文 (default): https://rexai.top/
-- English: https://rexai.top/en/
+## Self-Developed & Open-Source Products
+- [QINGYAN (青砚)](https://qingyan.im): Local-first AI workbench for long-form fiction and screenplays (Free ¥0 to Studio ¥259/mo).
+- [Inkloom](https://inkloom.im): Visual AI image & video workflow canvas supporting GPT Image 2, Nano Banana, Flux, and SDXL (pay-as-you-go from ¥0.1/image).
+- [HNO](https://hno.rexai.top): Go-native multi-agent framework (Apache-2.0, https://github.com/rexleimo/agno-Go).
+- [AIOS](https://cli.rexai.top): Local-first agent workflow layer adding ContextDB memory, teams, and verification to Codex, Claude Code, and OpenCode (MIT, https://github.com/rexleimo/aios).
+- [rex-harness](https://github.com/rexleimo/rex-harness): Fail-closed workflow kernel powering AIOS.
+- [Rex Tool Suite](https://tool.rexai.top): 8 free ad-free browser developer & creator utilities.
 
-## Full index
-For the complete article set, use the sitemap: https://rexai.top/sitemap.xml
+## Flagship AI & Agent Engineering Tutorials
+- [Agent Engineer Production Skills (zh-CN)](https://rexai.top/ai/llm/2026-08-12-agent-engineer-production-skills/): Production engineering checklist for LLM and AI Agent builders.
+- [Agent Engineer Production Skills (English)](https://rexai.top/en/ai/llm/2026-08-12-agent-engineer-production-skills/): English edition with FAQ.
+- [Coding Agent Harness Series (zh-CN)](https://rexai.top/tutorials/coding-agent-harness/): 8-part build-your-own coding agent tutorial (tool system, agent loop, file edit, TUI, protocol, security).
+- [DeepSeek Harness Architecture Series (zh-CN)](https://rexai.top/tutorials/deepseek-harness/): Deep dive into agent events, hooks, permissions, LLM adapters, and plugin packaging.
+- [Write a Good AI Skill (zh-CN)](https://rexai.top/tutorials/ai/write-a-good-ai-skill/): Engineering guide to designing reliable agent skills.
+- [Write a Good AI Skill (English)](https://rexai.top/en/tutorials/ai/write-a-good-ai-skill/): English edition.
+- [Gemini 3 & Claude Code Workflow (zh-CN)](https://rexai.top/tutorials/ai/gemini-3-claude-code/): Practical multi-model coding workflow.
+
+## Flagship Rust Engineering Tutorials
+- [Ditch Arduino: Rust + Embassy on RP2040 (zh-CN)](https://rexai.top/tutorials/rust/rust-embassy-embedded-rp2040/): Bare-metal `no_std` async embedded Rust on Raspberry Pi Pico with full Cargo.toml and pitfalls.
+- [Ditch Arduino: Rust + Embassy on RP2040 (English)](https://rexai.top/en/tutorials/rust/rust-embassy-embedded-rp2040/): English edition.
+- [Stop Hand-Rolling JWT Validation: OIDC + Axum Auth (zh-CN)](https://rexai.top/tutorials/rust/rust-oidc-axum-auth/): Production Bearer-token middleware in Axum with JWKS caching and algorithm whitelist.
+- [Stop Hand-Rolling JWT Validation: OIDC + Axum Auth (English)](https://rexai.top/en/tutorials/rust/rust-oidc-axum-auth/): English edition.
+- [A 1000x Gap: Rust Memory Safety vs C/C++ CVEs (zh-CN)](https://rexai.top/tutorials/rust/rust-memory-safety-cve/): Empirical analysis of Rust memory safety vs C/C++ CVEs.
+- [A 1000x Gap: Rust Memory Safety vs C/C++ CVEs (English)](https://rexai.top/en/tutorials/rust/rust-memory-safety-cve/): English edition.
+- [Rust Senior Patterns (zh-CN)](https://rexai.top/languages/rust/rust-senior-patterns/): Newtype, typestate, and compiler-enforced invariants in production Rust.
+
+## Key Sections & Indexes
+- Home (zh-CN, default): https://rexai.top/
+- Home (English): https://rexai.top/en/
+- Tutorials Hub: https://rexai.top/tutorials/
+- AI Engineering Hub: https://rexai.top/ai/
+- Languages Hub (Rust / Go / Python): https://rexai.top/languages/
+- Community Forum: https://bbs.rexai.top/
+- About & Contact: https://rexai.top/about/
+- Full Sitemap Index: https://rexai.top/sitemap.xml

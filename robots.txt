@@ -4,27 +4,47 @@ User-agent: Bingbot
 Allow: /
 Disallow: /admin/
 Disallow: /private/
+Disallow: /search?*
+Disallow: /*?s=
 
 # 其他爬虫
 User-agent: *
 Allow: /
 Disallow: /admin/
 Disallow: /private/
+Disallow: /search?*
+Disallow: /*?s=
 
 # ── Generative-engine / AI crawlers (GEO) ──
 
 # AI search / answer crawlers — allow
 User-agent: OAI-SearchBot
 Allow: /
+Allow: /llms.txt
 
 User-agent: ChatGPT-User
 Allow: /
+Allow: /llms.txt
 
 User-agent: PerplexityBot
 Allow: /
+Allow: /llms.txt
+
+User-agent: Perplexity-User
+Allow: /
+Allow: /llms.txt
 
 User-agent: Applebot
 Allow: /
+Allow: /llms.txt
+
+User-agent: Claude-SearchBot
+Allow: /
+Allow: /llms.txt
+
+User-agent: DuckAssistBot
+Allow: /
+Allow: /llms.txt
 
 # AI training crawlers — disallow
 User-agent: GPTBot
